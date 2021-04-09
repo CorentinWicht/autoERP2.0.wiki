@@ -46,7 +46,7 @@ With your raw EEG files (.bdf or .set 64 channels only), you will be able to:
 
 3) Epoch them based on your design.
 
-![](Screenshots/1.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/1.png)
 
 This first prompt allows you to indicate to the script which of these three steps you want to do. \
 Keep in mind that everything is skippable to allow flexibility.
@@ -56,7 +56,7 @@ In your first run, you should not have any epoching parameters. These parameters
 
 ### 1.2 Parameters
 
-![](Screenshots/2.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/2.png)
 
 This second prompt contains all the basic parameters for the steps you choose.
 Thus, if you decided not to filter your data on the last prompt, the question of the frequency band pass will not be displayed.
@@ -77,7 +77,7 @@ With the default values, the epoch will be restricted from 100ms pre-stimulus to
 
 ### 1.3 Algorithms options
 
-![](Screenshots/3.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/3.png)
 
 Three external algorithms are implemented in this filtering pipeline in addition to the baseline correction. \
 Links can be found in the Dependencies section of the [README.md](README.md). \
@@ -106,7 +106,7 @@ These files will have the same names and sub-folder tree structure as your raw f
 
 ### 1.5 Subject specific analyses
 
-![](Screenshots/4.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/4.png)
 
 You can decide to only choose a subset of files to be pre-processed. \ 
 It can be useful if you decide to include one or two additional participants after a first analysis, or if you've encountered a problem on one specific file.
@@ -119,7 +119,7 @@ If you choose the specific files option, a prompt will be displayed asking you t
 If you decided to import .mrk files and/or to epoch your data, a series of prompt will popup to determine your conditions and their triggers' caracteristics. \
 **When you are done, simply close the prompt to go to the next one.**
 
-![](Screenshots/5.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/5.png)
 
 In the first prompt, the script is asking you if you have different conditions within your files. \
 Each condition names as they appear on your files need to be written on separated lines. \
@@ -131,7 +131,7 @@ If you don't have conditions or if the conditions are identical in terms of even
 **⚠️ Please, do not use recursive condition names in your nomenclature, ex: "CondAB" and "CondA", or condition names repeating another code, ex: "Sbj12_2_CondSbj".** \
 **In these cases, the script might return a warning regarding the bad nomenclature.**
 
-![](Screenshots/6.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/6.png)
 
 In this prompt, you will need to list the trigger names in the first column **as they appear in the raw file, or as they appear in the .mrk file if you re-triggered the event**, how you want them to be renamed in the second column, their duration in order to indicate when to remove the epoch in the presence of an eye-blink (conditional to the [BLINKER algorithm](#13-algorithms-options)) in the third one, and a tick if you want to epoch the event or just erase it in the last column.
 
@@ -160,14 +160,14 @@ If you want to run ICA, it is thus adviced to only filter your data using the Fi
 
 ### 2.1 ICA Decomposition and Algorithms
 
-![](Screenshots/ICA_ComputeICA.png)
-![](Screenshots/ICA_Algorithms.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_ComputeICA.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_Algorithms.png)
 
 This first two prompts ask you, first, if you want to compute the independent component analysis (ICA; you should say no if the ICA decomposition has already been done on your files) and, if yes, in the second prompt you can decide which ICA algorithm to use (AMICA is recommanded since it is the [best performing algorithm](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0030135))
 
 
 ### 2.2 MPICH2
-![](Screenshots/ICA_MPICH2.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_MPICH2.png)
 
 If you selected AMICA as the ICA algorithm and it is the first time you are running it, the script will download and run the installation of the [MPICH2 software](https://www.mpich.org/) (required to run AMICA). In case the download and/or the installation, follow these links: \
 [64-bits Windows machines](http://www.mpich.org/static/downloads/1.4/mpich2-1.4-win-x86-64.msi) \
@@ -175,18 +175,18 @@ If you selected AMICA as the ICA algorithm and it is the first time you are runn
 
 
 ### 2.3 Loading and Saving Data
-![](Screenshots/ICA_LoadData.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_LoadData.png)
 
 Indicate the most upper folder containing all your **epoched data**. 
 
-![](Screenshots/ICA_SaveData.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_SaveData.png)
 
 Indicate where to save your data files i) containing the ICA decomposition matrices and ii) the ones for which you will have rejected specific components.  
 
 
 ### 2.4 Suffixes
 
-![](Screenshots/ICA_FileNames.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_FileNames.png)
 
 Related to the previous prompt, you will have to determine suffixes for each file type to be imported/exported: \
 ```
@@ -197,14 +197,14 @@ Related to the previous prompt, you will have to determine suffixes for each fil
 
 ### 2.5 Folders to Include
 
-![](Screenshots/ICA_IncludedFolders.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_IncludedFolders.png)
 
 Select the folders on which you would like to apply ICA decomposition and/or reject specific ICA components. 
 
 
 ### 2.6 ICA Computation
 
-![](Screenshots/ICA_Computation.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_Computation.png)
 
 If you see these outputs in MATLAB's Command Window it means that the ICA decomposition is ongoing.
 
@@ -212,7 +212,7 @@ If you see these outputs in MATLAB's Command Window it means that the ICA decomp
 ### 2.7 ICA Rejection
 #### 2.7.1 All Components
 
-![](Screenshots/ICA_ClassifierReject.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_ClassifierReject.png)
 
 These 3 displays indicate the results of the ICLabel classifier for all the components (here 1-63 components). You can click on the number of any of these components to have a closer look at its decomposition (*see* [Chapter 2.7.2](#272-single-component)). \
 In the middle, you will find a table in which you can report which components should be rejected. There is already a pre-selection based on the classifier (i.e. all components which are not labelled ```Brain``` are de facto pre-selected). You can press the ```Clear``` button if you prefer to define the list manually. 
@@ -221,7 +221,7 @@ In the middle, you will find a table in which you can report which components sh
 
 #### 2.7.2 Single Component
 
-![](Screenshots/ICA_SingleCompReject.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_SingleCompReject.png)
 
 Once you click on any component number a display like this will pop-up. \
 It is based on the display from the ICLabel plugin, specifically you find:
@@ -236,7 +236,7 @@ It is based on the display from the ICLabel plugin, specifically you find:
 #### 2.7.3 Visualization of Result
 
 *ASR Visualization scheme*
-![](Screenshots/ICA_VisualizeChanges.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_VisualizeChanges.png)
 
 Here you have the possibility to visualize the changes that will occur to the EEG file activity if you decide to reject the components that you selected. \
 ```
@@ -247,12 +247,12 @@ Here you have the possibility to visualize the changes that will occur to the EE
 ```
 
 *EEGLAB Visualization scheme*
-![](Screenshots/ICA_VisualizeChangesEEGLAB.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_VisualizeChangesEEGLAB.png)
 
 This EEGLAB built-in activity visualization will pop-up if the script cannot use ASR Visualization scheme (*known to be instable*).
 
 *Closing Visualization*
-![](Screenshots/ICA_CloseVisualization.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_CloseVisualization.png)
 
 This prompt enables you to close all figures when you are done and also provides you with an indication regarding the amount of the original EEG data that will be preserved after IC rejection.
 
@@ -260,7 +260,7 @@ This prompt enables you to close all figures when you are done and also provides
 
 #### 2.7.4 Confirm Rejection
 
-![](Screenshots/ICA_ConfirmReject.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/ICA_ConfirmReject.png)
 
 Finally, this is a last recall/warning before you actually apply the IC rejection. \
 If you press on ```Cancel``` or you close the window, the script will re-run the steps in [Chapter 2.7](#27-ica-rejection) until you are satisfied with you results.
@@ -284,7 +284,7 @@ It means that the conditions' name need to be written in the same way somewhere 
 
 ### 3.1 Settings
 
-![](Screenshots/7.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/7.png)
 
 In this first prompt, you will tell the script what you want to do.
 
@@ -307,7 +307,7 @@ The last line ask you if you want to save the signal just before the averaging. 
 
 ### 3.2 Parameters
 
-![](Screenshots/8.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/8.png)
 
 In this prompt, the script asks you for the suffix of your epoched data to know which files to load, akin to what is done in the filtering_epoching.m script's [second prompt](#12-parameters). It also asks you which suffix you want to add to the final ERP files to be exported.
 
@@ -338,12 +338,12 @@ You can skip this help by closing the window.
 
 **_For each of the following prompt, close the window to continue._**
 
-![](Screenshots/9.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/9.png)
 
 Same logic as in the [epoching parameters](#16-epoching-parameters): write the condition names you used in your nomenclature in each line of this prompt.
 If you don't have conditions in your design, **delete the default cells' value.**
 
-![](Screenshots/10.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/10.png)
 
 For each condition you specified, a prompt will appear for you to design your ERPs' averaging parameters.
 
@@ -365,7 +365,7 @@ A log.txt file is exported and saved with the ERPs to explain everything every s
 
 A Ntrials.xlsx file is written, containing all the numbers of rejected epochs for each file (see screenshot bellow).
 
-![](Screenshots/11.png)
+![](https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshots/11.png)
 
 Each line corresponds to an ERP. The columns represent:
 
