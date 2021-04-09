@@ -7,8 +7,9 @@
   * [1.3 Algorithms options](#13-algorithms-options)
   * [1.4 Files path](#14-files-path)
   * [1.5 Subject specific analyses](#15-subject-specific-analyses)
-  * [1.6 Epoching parameters](#16-epoching-parameters)
-  * [1.7 Output files](#17-output-files)
+  * [1.6 Channels rejection](#16-channels-rejection)
+  * [1.7 Epoching parameters](#17-epoching-parameters)
+  * [1.8 Output files](#18-output-files)
 - [2 Comp ICA.m](#2-comp-icam)
   * [2.1 ICA Decomposition and Algorithms](#21-ica-decomposition-and-algorithms)
   * [2.2 MPICH2](#22-mpich2)
@@ -115,8 +116,22 @@ It can be useful if you decide to include one or two additional participants aft
 
 If you choose the specific files option, a prompt will be displayed asking you to tick the files you want to run the script on.
 
+### 1.6 Channels rejection
 
-### 1.6 Epoching parameters
+If in the [1.1 Settings](#11-settings) section you indicated that you want to *interpolate channels for specific subjects*, two possibility may arise:
+1) If you don't have interpolation parameters:
+This Excel window will pop-up and ask you to type in the list of channels to remove for each line. 
+**ONLY when you are finished, press the *OK* button in the prompt **.
+[[https://github.com/CorentinWicht/autoERP2.0/blob/master/Screenshots/ChansExcel.png]]
+
+2) If you already have interpolation parameters:
+You will have the possibility to load a .csv or .mat file which will **have to be structured in the same way as in the figure above !**.
+[[https://github.com/CorentinWicht/autoERP2.0/blob/master/Screenshots/ChansLoad.png]]
+
+In both cases, the script will remove for each to-be-processed file the provided electrodes and will reintegrate them later for interpolation (i.e. after pre-processing).
+The idea of removing to-be-interpolated electrodes before pre-processing is to avoid injecting high-amplitude noise into the algorithms!  
+
+### 1.7 Epoching parameters
 
 If you decided to import .mrk files and/or to epoch your data, a series of prompt will popup to determine your conditions and their triggers' caracteristics. \
 **When you are done, simply close the prompt to go to the next one.**
@@ -144,7 +159,7 @@ After these, you will have to choose where you want the parameters to be saved (
 It will allow you to load these parameters the next time you run the script on the same dataset by saying 'Y' in the last line of the [settings prompt](#11-settings).
 
 
-### 1.7 Output files
+### 1.8 Output files
 
 That's it ! Your files are ready to be filtered, re-triggered, and epoched.
 
