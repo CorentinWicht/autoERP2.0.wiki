@@ -46,7 +46,7 @@ With your raw EEG files (.bdf or .set 64 channels only), you will be able to:
 
 3) Epoch them based on your design.
 
-[[https://github.com/CorentinWicht/autoERP2.0/tree/master/Screenshot/2.png|alt=2]]
+[[https://github.com/CorentinWicht/autoERP2.0/blob/master/Screenshots/1.png]]
 
 This first prompt allows you to indicate to the script which of these three steps you want to do. \
 Keep in mind that everything is skippable to allow flexibility.
