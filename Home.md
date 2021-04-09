@@ -65,7 +65,7 @@ Thus, if you decided not to filter your data on the last prompt, the question of
 Ex: *"Cond1.bdf"*. In this case, only the bdf files finishing by *"Cond1"* will be loaded.
 
 2) After filtering, a filtered .set copy of your files will be saved. \
-With the default value, your filetered files will be named *FileName_filtered.set*. \
+With the default value, your filtered files will be named *FileName_filtered.set*. \
 The same logic is applied for the saved epoched files.
 
 3) The lower and upper thresholds of the epoching interval. \ 
@@ -73,6 +73,8 @@ With the default values, the epoch will be restricted from 100ms pre-stimulus to
 **A space needs to separate the two values (e.g. [100 700]).**
 
 4) If there is a trigger delay between the trigger data imported from the .mrk file and the real display on the experimental screen, you can adjust it here.
+
+5) Here you can define boundary triggers (e.g. beg and end of a block of trials). If you do define boundaries, only the data inbetween these boundaries will be kept and the remaining data be removed. The idea is to avoid injecting noisy data to the pre-processing algorithms. **The two triggers beed to be separated by a semi-colon (";").**
 
 
 ### 1.3 Algorithms options
