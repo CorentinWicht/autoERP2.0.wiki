@@ -41,11 +41,10 @@
 
 With your raw EEG files (.bdf or .set 64 channels only), you will be able to:
 
-1) Filter their signals
-
-2) Re-specify their triggers (accept inputs from .mrk files)
-
-3) Epoch them based on your design.
+1. Filter their signals
+2. Re-specify their triggers (accept inputs from .mrk files)
+3. Epoch them based on your design.
+4. Specify which electrodes should be removed prior to preprocessing and interpolated afterwards (see [1.6 Channels rejection](#16-channels-rejection)).
 
 [[https://github.com/CorentinWicht/autoERP2.0/blob/master/Screenshots/1.png]]
 
@@ -121,11 +120,11 @@ If you choose the specific files option, a prompt will be displayed asking you t
 If in the [1.1 Settings](#11-settings) section you indicated that you want to *interpolate channels for specific subjects*, two possibility may arise:
 1) If you don't have interpolation parameters:
 This Excel window will pop-up and ask you to type in the list of channels to remove for each line. 
-**ONLY when you are finished, press the *OK* button in the prompt **.
+**ONLY when you are finished, press the *OK* button in the prompt**.
 [[https://github.com/CorentinWicht/autoERP2.0/blob/master/Screenshots/ChansExcel.png]]
 
 2) If you already have interpolation parameters:
-You will have the possibility to load a .csv or .mat file which will **have to be structured in the same way as in the figure above !**.
+You will have the possibility to load a .csv or .mat file which will **have to be structured in the same way as in the figure above !**
 [[https://github.com/CorentinWicht/autoERP2.0/blob/master/Screenshots/ChansLoad.png]]
 
 In both cases, the script will remove for each to-be-processed file the provided electrodes and will reintegrate them later for interpolation (i.e. after pre-processing).
